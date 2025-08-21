@@ -1,0 +1,323 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  list-style-type: none;
+  text-decoration: none;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.top-label {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #435072;
+  padding: 20px;
+  color: white;
+}
+.change-sec {
+  padding: 10px;
+  border: 1px solid white;
+  border-radius: 8px;
+  height: 40px;
+  display: flex;
+}
+select {
+  background: none;
+  border: none;
+  color: white;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+}
+.links {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+a {
+  color: #435072;
+}
+.container {
+  width: 1400px;
+  margin: 0 auto;
+}
+.im-main {
+  height: 600px;
+  background: url(../images/bck-image.png) no-repeat;
+  background-size: cover;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.button {
+  width: 180px;
+  padding: 10px;
+  border: 1px dashed grey;
+  background-color: white;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 70px;
+}
+.info-main {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  justify-items: center;
+}
+h1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+h1 {
+  color: #435072;
+  font-size: 50px;
+  font-weight: 700;
+}
+.company-info {
+  height: 680px;
+  /* background: url(../images/about-bck.png) no-repeat; */
+  background-size: cover;
+  background-image: linear-gradient(
+      rgba(69, 63, 63, 0.5),
+      rgba(54, 50, 50, 0.5)
+    ),
+    url(../images/about-bck.png);
+}
+.ab-button {
+  width: 150px;
+  background-color: white;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+.title {
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.company-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+}
+.partners h2 {
+  font-size: 30px;
+  font-weight: 600;
+  color: #435072;
+}
+.partners {
+  padding: 80px;
+  display: flex;
+  gap: 80px;
+}
+.part-info {
+  display: grid;
+  grid-template-columns: repeat(4, 250px);
+  justify-items: center;
+  align-items: center;
+  gap: 20px;
+}
+.products {
+  background: url(../images/prodc-bck.jpg) no-repeat;
+  background-size: cover;
+  height: 700px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 80px;
+}
+.prd-main {
+  width: 520px;
+  height: 315px;
+  border-radius: 10px;
+}
+.product-images {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: space-around;
+  align-items: center;
+  grid-template-rows: 400px;
+}
+.product-par {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  margin-top: -50px;
+  color: white;
+}
+.product-par h3 {
+  font-size: 30px;
+}
+.product-title {
+  color: white;
+  font-size: 30px;
+  margin-bottom: -30px;
+}
+.services {
+  background: url(../images/services-bck.jpg) no-repeat;
+  background-size: cover;
+  height: 800px;
+  padding: 35px;
+}
+.services-alt {
+  display: flex;
+  align-items: center;
+  color: #435072;
+}
+.services-title {
+  color: #435072;
+  margin-top: 40px;
+  font-size: 25px;
+}
+.services-boxes {
+  grid-template: ;
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(3, 400px);
+  grid-template-rows: repeat(2, 250px);
+  justify-content: center;
+  gap: 20px;
+}
+.alt-icon {
+  padding: 6px;
+  border-radius: 50%;
+  background-color: rgba(232, 221, 244, 0.8);
+}
+.box {
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  display: grid;
+}
+.services-boxes .box:nth-child(1) {
+  margin-top: -25px;
+  margin-bottom: 25px;
+}
+.brands {
+  background: url(../images/brendler\ bg.png) no-repeat;
+  background-size: cover;
+  height: 250px;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.brands-box {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+}
+.brands-boxes {
+  display: grid;
+  grid-template-columns: repeat(3, 257px);
+  grid-template-rows: 84px;
+  gap: 50px;
+}
+.brands-title {
+  font-size: 35px;
+  font-weight: 600;
+  color: white;
+}
+.galery {
+  padding-top: 30px;
+  height: 600px;
+}
+.fotos {
+  margin-top: 70px;
+}
+.galery-title {
+  font-size: 30px;
+  font-weight: 600;
+  color: #435072;
+  margin-left: 40px;
+  padding-top: 20px;
+}
+.suallar {
+  background: url(../images/suallar-bck.jpg) no-repeat;
+  background-size: cover;
+  height: 600px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+input {
+  width: 400px;
+  height: 60px;
+  text-align: center;
+  border: 1px solid rgb(212, 212, 212);
+  border-radius: 10px;
+}
+form {
+  display: grid;
+  grid-template-columns: 400px 400px;
+  grid-template-rows: 60px 60px;
+  gap: 30px;
+}
+form input:nth-child(3) {
+  grid-column-start: 2;
+  grid-column-end: 2;
+  grid-row-start: 1;
+  grid-row-end: 3;
+  height: 240px;
+}
+button {
+  padding: 10px;
+  background-color: #435072;
+  color: white;
+  border-radius: 10px;
+  border: none;
+  width: 150px;
+  height: 50px;
+}
+.sual-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 25px;
+  color: #435072;
+}
+.sual-title h3 {
+  font-size: 40px;
+}
+
+footer {
+  background: url(../images/footer\ bg.png) no-repeat;
+  background-size: cover;
+  height: 500px;
+  padding: 60px;
+}
+.foot-logo img {
+  width: 170;
+  height: 100px;
+}
+.foot-webs {
+  padding: 10px;
+  background: none;
+  border: 1px solid white;
+  border-radius: 8px;
+}
+.ft-logos {
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+}
+.ft-links {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
